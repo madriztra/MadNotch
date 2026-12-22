@@ -14,6 +14,7 @@
   <a href="https://github.com/madriztra/MadNotch/releases/latest/download/MadNotch-Setup.exe"><b>Download for Windows</b></a>
   &nbsp;·&nbsp; <a href="#features">Features</a>
   &nbsp;·&nbsp; <a href="#privacy">Privacy</a>
+  &nbsp;·&nbsp; <a href="https://github.com/madriztra/MadNotch-Source">Source</a>
   &nbsp;·&nbsp; <a href="README.id.md">Bahasa Indonesia</a>
 </p>
 

@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/madriztra/MadNotch/releases/latest/download/MadNotch-Setup.exe"><b>Unduh untuk Windows</b></a>
+  &nbsp;·&nbsp; <a href="https://github.com/madriztra/MadNotch-Source">Kode sumber</a>
   &nbsp;·&nbsp; <a href="README.md">English</a>
 </p>
 
