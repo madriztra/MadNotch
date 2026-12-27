@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/madriztra/MadNotch/releases/latest"><img src="https://img.shields.io/github/v/release/madriztra/MadNotch?color=101014&label=version" alt="Latest version"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-4a4e58" alt="Windows 10 and 11">
-  <img src="https://img.shields.io/badge/installer-1.3%20MB-4a4e58" alt="Installer size 1.3 MB">
+  <img src="https://img.shields.io/badge/installer-1.6%20MB-4a4e58" alt="Installer size 1.6 MB">
 </p>
 
 <p align="center">
@@ -29,13 +29,15 @@
 | | |
 | --- | --- |
 | **Now playing** | Shows the song, artist, and cover from Spotify, YouTube in your browser, and other apps that use Windows media controls. |
-| **Player controls** | Play, pause, next, previous, and seek. You can also open audio files from your computer. |
+| **Player controls** | Play, pause, next, previous, and seek. You can also open several audio files from your computer and shuffle or repeat them. |
+| **Volume** | Scroll over the notch to change the Windows volume. |
 | **Synced lyrics** | Lyrics follow the song and slide up line by line in the notch. Click a line to jump to it. |
 | **Alarms** | Daily alarms with names, on/off switches, and a 5-minute snooze. |
 | **Weather and location** | Current weather and a 5-day forecast for your GPS location, or for a city you choose. |
 | **Customize** | Color, opacity, corners, size, width, position, and animations. |
 | **Tray icon** | Open the panel, hide the notch, change language, or quit. |
-| **Two languages** | English and Bahasa Indonesia, in both the app and the installer. |
+| **Automatic updates** | New versions install by themselves while the notch is idle. You can turn this off. |
+| **Six languages** | English, Bahasa Indonesia, فارسی, Türkçe, Azərbaycanca, and Русский, in the app, tray menu, and installer. |
 
 ## Screenshots
 
@@ -51,6 +53,10 @@
   <tr>
     <td><img src="images/customize.png" alt="MadNotch customize settings"></td>
     <td><img src="images/indonesian.png" alt="MadNotch in Bahasa Indonesia"></td>
+  </tr>
+  <tr>
+    <td><img src="images/russian.png" alt="MadNotch weather panel in Russian"></td>
+    <td><img src="images/persian.png" alt="MadNotch music player in Persian"></td>
   </tr>
 </table>
 
@@ -68,6 +74,12 @@ MadNotch is not code-signed yet, so Windows SmartScreen may show a warning. Comp
 
 **Requirements:** 64-bit Windows 10 or 11 and the [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/), which Windows 11 includes.
 
+### Updates
+
+From version 1.1.0, MadNotch looks for a new release on GitHub shortly after it starts and every 6 hours. It checks the installer's SHA-256 before installing, then reopens by itself. To stop this, turn off **Customize → Automatic updates**.
+
+Version 1.0.0 cannot update itself, so install 1.1.0 or later once by hand.
+
 ### Silent install
 
 ```powershell
@@ -83,6 +95,7 @@ Open **Settings → Apps → Installed apps** in Windows and remove MadNotch.
 | Action | Result |
 | --- | --- |
 | Hover over or click the notch | Open the panel |
+| Scroll over the notch | Change the Windows volume |
 | Right-click the notch | Open **Customize** |
 | Click the tray icon | Open the panel |
 | Right-click the tray icon | Hide the notch, change language, or quit |
@@ -96,6 +109,7 @@ MadNotch has no account, ads, or server of its own. Settings and alarms stay on 
 | [LRCLIB](https://lrclib.net) | Song title and artist | Find lyrics |
 | [Open-Meteo](https://open-meteo.com) | Coordinates, or the city you type | Weather |
 | [BigDataCloud](https://www.bigdatacloud.com) | Coordinates | Place name, or an estimate when GPS is off |
+| [GitHub](https://github.com) | A request for the latest release, with no personal data added | Automatic updates |
 
 To avoid using GPS, type a city in **Customize → City**.
 
@@ -114,7 +128,22 @@ Lyrics come from LRCLIB, a community database. Some songs are missing, and some 
 Yes. Right-click the tray icon and choose **Quit MadNotch**.
 
 **Is it open source?**
-No. This repository holds the releases, documentation, and issue tracker.
+Yes, under the MIT license. The code is in [MadNotch-Source](https://github.com/madriztra/MadNotch-Source). This repository holds the releases, documentation, and issue tracker.
+
+## Contributors
+
+Thank you to the people who helped make MadNotch better:
+
+<table>
+  <tr>
+    <td align="center"><a href="https://github.com/Vahid2585"><img src="https://github.com/Vahid2585.png?size=96" width="64" alt="Vahid2585"><br><b>Vahid2585</b></a></td>
+    <td>Persian, Turkish, and Azerbaijani, multi-file playback, shuffle, repeat, mouse wheel volume, and the build workflow</td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/Voinorovskii"><img src="https://github.com/Voinorovskii.png?size=96" width="64" alt="Voinorovskii"><br><b>Voinorovskii</b></a></td>
+    <td>Proposed Russian language support</td>
+  </tr>
+</table>
 
 ## Feedback
 
@@ -122,4 +151,4 @@ Found a problem or have an idea? [Open an issue](https://github.com/madriztra/Ma
 
 ---
 
-© 2026 madriztra. All rights reserved. MadNotch is not affiliated with Apple, Spotify, or Google.
+© 2026 madriztra. MadNotch is not affiliated with Apple, Spotify, or Google.
